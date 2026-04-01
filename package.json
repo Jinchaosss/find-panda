@@ -1,0 +1,10 @@
+{
+  "name": "find-panda",
+  "type": "2d",
+  "version": "3.8.8",
+  "uuid": "2c302d1a-e335-4956-9e6d-752584ec55a5",
+  "creator": {
+    "version": "3.8.8",
+    "dependencies": {}
+  }
+}
